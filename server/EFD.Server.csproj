@@ -25,6 +25,8 @@
     <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="11.0.1" />
 
     <PackageReference Include="Microsoft.Extensions.Hosting.WindowsServices" Version="11.0.1" />
+    <dependabot/nuget/server/Microsoft.Extensions.Hosting.Systemd-11.0.1
+    <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="11.0.1" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Systemd" Version="8.0.1" />
 main
     <Content Update="wwwroot\**" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
